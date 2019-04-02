@@ -1,3 +1,5 @@
+![](https://github.com/scolerick/uxportfolio/blob/master/me2.jpg?raw=true)
+
 # 300 word bio
 
 Hi, my name is Sarah Colerick and I’m a designer with a passion for leadership. I create unique, balanced visual experiences. I love researching different ways UX can impact accessibility. 
