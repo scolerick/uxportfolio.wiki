@@ -2,13 +2,13 @@
 
 # 300 word bio
 
-Hi, my name is Sarah Colerick and I’m a designer with a passion for leadership.  I am a recent graduate from Eastern Washington University. I received a bachelors degree in Visual Communication Design and a certificate in User Experience. I create unique, balanced visual experiences. I love researching different ways UX can impact accessibility. 
+Hi, my name is Sarah Colerick and I’m a designer with a passion for leadership. At Eastern Washington University, I received a BA degree in Visual Communication Design and a certificate in User Experience. I love researching different ways User Experience can impact accessibility. 
 
-I have a huge love for the Walt Disney company and the magic Disney Resort experiences can bring kids and adults of all ages. In the Fall of 2018, I completed an entertainment costuming internship at Disneyland where I dressed characters like Belle, Cinderella, and Chip and Dale, as well as maintained their costumes. I enjoyed unique backstage experiences with costumed characters that will always stay with me. 
+I have a huge love for the Walt Disney company. In the Fall of 2018, I completed an entertainment costuming internship at Disneyland. I dressed characters like Belle, Cinderella, and Chip and Dale, as well as maintained their costumes. In my role, I had to key into body language to ensure character performer safety. In Fall of 2019, I’ll work in Entertainment with Disney World as a Photopass Photographer. For this role, I’ll be taking photos of vacationers while working with character attendants to provide magical guest experiences during character interactions.
 
-In Fall of 2019, I will be working again in Entertainment with Disneyworld and I will be a Photopass Photographer. I will be taking photos of vacationers and working with character attendants to provide magical guest experiences during character interactions. 
+I worked as a camp counselor for special needs kids and adults at Camp Beausite NW. The camp setting provided camp counselors with a unique opportunity to bridge the gaps between caregiver, companion, and friend while also challenging us to ensure camper and counselor safety in all activities. This experience was incredibly valuable. It opened my eyes to different methods of communication while also helping me to become more compassionate.
 
-Eventually, I hope to study Inclusive Design. I hope that my experience in working with special needs kids and adults will help me to create applications that will ease their lives. I love working with campers who utilize symbol based communication apps, but in my work I’ve noticed that some campers still need help setting up their applications. I hope to work with companies that put out applications like ProLoQuo to ease the onboarding experience  of their app so that users might be able to communicate more. 
+I will study Inclusive Design, which encompasses user experience and accessibility. My experience in working with special needs kids and adults will help me create applications that will ease their lives. Concerning symbol based AAC (augmentative and alternative communication) applications, I’ve noticed that some users need help setting up their applications. There is still research that needs to be done about user experience and accessibility. My goal is to work with organizations that create AAC applications to ease the onboarding experience of their app with the intent of enabling more communication. 
 
 # 150 word bio
 
