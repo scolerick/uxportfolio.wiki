@@ -26,4 +26,4 @@ I want to work with the developers of symbol to speech applications to improve t
 
 # elevator pitch
 
-Hi, I'm Sarah. I'm a multimedia designer. I specialize in print, web, and mobile design. I'm passionate about inclusive design within the realm of disability. Let's make something beautiful together.
+Hi, I'm Sarah. I'm a multimedia designer. I'm passionate about inclusive design within the realm of disability. Let's make something beautiful together.
